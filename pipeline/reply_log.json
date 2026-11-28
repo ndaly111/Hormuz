@@ -581,5 +581,27 @@
     "text": "We're tracking just 2.7 commercial transits daily through Hormuz now, down 97% from normal. Iran's new tugboat blacklist is making even those few passages riskier to complete.",
     "image": true,
     "followers": 198
+  },
+  {
+    "ts": "2026-11-28T21:27:08+00:00",
+    "target_uri": "at://did:plc:7qqkq2zdwq4j5jingukgtuky/app.bsky.feed.post/3n3f5h6bojk2s",
+    "target_url": "https://bsky.app/profile/joncooper-us.bsky.social/post/3n3f5h6bojk2s",
+    "target_author": "joncooper-us.bsky.social",
+    "target_likes": 314,
+    "reply_uri": "at://did:plc:re5ruem7nstbawfze2d3oizy/app.bsky.feed.post/3n3fnfs4nvx2g",
+    "text": "We're at 2.7 transits per day through Hormuz now, 97% below normal. The strikes you mention are part of a larger collapse in who's willing to attempt passage at all.",
+    "image": true,
+    "followers": 200
+  },
+  {
+    "ts": "2026-11-28T21:27:08+00:00",
+    "target_uri": "at://did:plc:u4o26nximjdtgooqshfz45zr/app.bsky.feed.post/3n3euzrlyck2o",
+    "target_url": "https://bsky.app/profile/shipwreck75.bsky.social/post/3n3euzrlyck2o",
+    "target_author": "shipwreck75.bsky.social",
+    "target_likes": 49,
+    "reply_uri": "at://did:plc:re5ruem7nstbawfze2d3oizy/app.bsky.feed.post/3n3fnfuit5j2i",
+    "text": "Day 263 of closure and we're seeing 2.7 commercial transits daily, that's 3% of normal traffic. The blockade is holding hard despite the attempts you're tracking.",
+    "image": true,
+    "followers": 200
   }
 ]
