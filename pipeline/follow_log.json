@@ -1798,5 +1798,95 @@
     "bio_keyword_hits": 0,
     "query_hits": 2,
     "score": 15.0
+  },
+  {
+    "ts": "2026-12-01T05:38:47+00:00",
+    "did": "did:plc:44nqaybxuzeqce6vtnz7paqs",
+    "handle": "sarahkirchberger.bsky.social",
+    "followers_count": 3470,
+    "bio_keyword_hits": 2,
+    "query_hits": 1,
+    "score": 28.5
+  },
+  {
+    "ts": "2026-12-01T05:38:47+00:00",
+    "did": "did:plc:n3u2l4ovqikd26d63kssang6",
+    "handle": "1earthmedia.bsky.social",
+    "followers_count": 2721,
+    "bio_keyword_hits": 1,
+    "query_hits": 1,
+    "score": 17.7
+  },
+  {
+    "ts": "2026-12-01T05:38:48+00:00",
+    "did": "did:plc:7zw63manhrckd6la3oyc33hf",
+    "handle": "benwinkley.bsky.social",
+    "followers_count": 880,
+    "bio_keyword_hits": 1,
+    "query_hits": 1,
+    "score": 15.9
+  },
+  {
+    "ts": "2026-12-01T05:38:48+00:00",
+    "did": "did:plc:dmkvy7s4yhxs6cnbyh62was2",
+    "handle": "badwebsites.bsky.social",
+    "followers_count": 34588,
+    "bio_keyword_hits": 0,
+    "query_hits": 2,
+    "score": 15.0
+  },
+  {
+    "ts": "2026-12-01T05:38:48+00:00",
+    "did": "did:plc:m7jpx43iuyb2dsd7h4lczvfz",
+    "handle": "euwatch.live",
+    "followers_count": 13938,
+    "bio_keyword_hits": 0,
+    "query_hits": 2,
+    "score": 15.0
+  },
+  {
+    "ts": "2026-12-01T05:38:48+00:00",
+    "did": "did:plc:qjx6rjadxt5gktrxdbzru2vv",
+    "handle": "dutchbellbeaker.bsky.social",
+    "followers_count": 4463,
+    "bio_keyword_hits": 0,
+    "query_hits": 2,
+    "score": 14.5
+  },
+  {
+    "ts": "2026-12-01T05:38:48+00:00",
+    "did": "did:plc:flijdq6nzuscczuhvv2lt7bp",
+    "handle": "newsmax.com",
+    "followers_count": 3643,
+    "bio_keyword_hits": 0,
+    "query_hits": 2,
+    "score": 13.6
+  },
+  {
+    "ts": "2026-12-01T05:38:48+00:00",
+    "did": "did:plc:apfdkzikljmptk6qiex35swy",
+    "handle": "abc-news.bsky.social",
+    "followers_count": 2140,
+    "bio_keyword_hits": 0,
+    "query_hits": 2,
+    "score": 12.1
+  },
+  {
+    "ts": "2026-12-01T05:38:48+00:00",
+    "did": "did:plc:hyjajzh4ysdvdtob63pl56oa",
+    "handle": "mapocoloco.bsky.social",
+    "followers_count": 1678,
+    "bio_keyword_hits": 0,
+    "query_hits": 2,
+    "score": 11.7
+  },
+  {
+    "ts": "2026-12-01T05:38:48+00:00",
+    "did": "did:plc:6dgz7wzff4s7h6mehglluabi",
+    "handle": "zeseadog1966.bsky.social",
+    "followers_count": 1348,
+    "bio_keyword_hits": 0,
+    "query_hits": 2,
+    "score": 11.3
   }
 ]
