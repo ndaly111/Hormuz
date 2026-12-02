@@ -5693,5 +5693,20 @@
       "quotes": 0
     },
     "kind": "weekly_recap"
+  },
+  {
+    "ts": "2026-12-02T11:02:32+00:00",
+    "post_uri": "at://did:plc:re5ruem7nstbawfze2d3oizy/app.bsky.feed.post/3n3omea4tgm2y",
+    "lede": "Three tankers hit mines in Hormuz as traffic collapses to 2% of normal on day 271",
+    "had_news_cluster": true,
+    "story_headline": "Oil Prices Rise as Attacks on Shipping Renew Supply Concerns",
+    "outlets": [
+      "CNBC",
+      "Reuters",
+      "WSJ",
+      "gCaptain"
+    ],
+    "article_count": 74,
+    "engagement": null
   }
 ]
