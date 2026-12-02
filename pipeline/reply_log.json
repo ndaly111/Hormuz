@@ -603,5 +603,16 @@
     "text": "Day 263 of closure and we're seeing 2.7 commercial transits daily, that's 3% of normal traffic. The blockade is holding hard despite the attempts you're tracking.",
     "image": true,
     "followers": 200
+  },
+  {
+    "ts": "2026-12-02T12:01:54+00:00",
+    "target_uri": "at://did:plc:6qsr3ebzrptzaycswv63nnh4/app.bsky.feed.post/3n3mklgkbga2t",
+    "target_url": "https://bsky.app/profile/yourdigitalbrain.bsky.social/post/3n3mklgkbga2t",
+    "target_author": "yourdigitalbrain.bsky.social",
+    "target_likes": 49,
+    "reply_uri": "at://did:plc:re5ruem7nstbawfze2d3oizy/app.bsky.feed.post/3n3opopt2ot27",
+    "text": "We're at 1.7 commercial transits per day now, down 98% from pre-war levels. The price moves you're seeing track the traffic collapse, not just the incidents.",
+    "image": true,
+    "followers": 205
   }
 ]
