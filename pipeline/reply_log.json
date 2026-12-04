@@ -614,5 +614,16 @@
     "text": "We're at 1.7 commercial transits per day now, down 98% from pre-war levels. The price moves you're seeing track the traffic collapse, not just the incidents.",
     "image": true,
     "followers": 205
+  },
+  {
+    "ts": "2026-12-04T21:43:33+00:00",
+    "target_uri": "at://did:plc:vshm22iq72pfmlgsxqyutvku/app.bsky.feed.post/3n3simtzrvs2a",
+    "target_url": "https://bsky.app/profile/rightardia.bsky.social/post/3n3simtzrvs2a",
+    "target_author": "rightardia.bsky.social",
+    "target_likes": 98,
+    "reply_uri": "at://did:plc:re5ruem7nstbawfze2d3oizy/app.bsky.feed.post/3n3ur4pnxur2t",
+    "text": "We're tracking 1.7 commercial transits per day through Hormuz, down 98% from pre-war levels. The strait is effectively closed to normal traffic.",
+    "image": true,
+    "followers": 205
   }
 ]
