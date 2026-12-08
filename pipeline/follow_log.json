@@ -1888,5 +1888,95 @@
     "bio_keyword_hits": 0,
     "query_hits": 2,
     "score": 11.3
+  },
+  {
+    "ts": "2026-12-08T04:11:18+00:00",
+    "did": "did:plc:2f6dp7vhgeyyprjkga2ds3os",
+    "handle": "joelwing.bsky.social",
+    "followers_count": 193,
+    "bio_keyword_hits": 0,
+    "query_hits": 6,
+    "score": 30.2
+  },
+  {
+    "ts": "2026-12-08T04:11:18+00:00",
+    "did": "did:plc:3f633uagkqerwqrg6tnsukku",
+    "handle": "dannykpolitics.bsky.social",
+    "followers_count": 516,
+    "bio_keyword_hits": 2,
+    "query_hits": 1,
+    "score": 25.5
+  },
+  {
+    "ts": "2026-12-08T04:11:18+00:00",
+    "did": "did:plc:vit6xxnsgqpbuc5nbra2h7ez",
+    "handle": "golddollardaily.bsky.social",
+    "followers_count": 29,
+    "bio_keyword_hits": 1,
+    "query_hits": 3,
+    "score": 25.0
+  },
+  {
+    "ts": "2026-12-08T04:11:18+00:00",
+    "did": "did:plc:hqdhhilcqs5snxxcou6hp6q4",
+    "handle": "shimanta.bsky.social",
+    "followers_count": 125,
+    "bio_keyword_hits": 0,
+    "query_hits": 4,
+    "score": 20.1
+  },
+  {
+    "ts": "2026-12-08T04:11:18+00:00",
+    "did": "did:plc:v2hxrodid2iujcdxtp44k4n5",
+    "handle": "gazewire.com",
+    "followers_count": 124,
+    "bio_keyword_hits": 0,
+    "query_hits": 4,
+    "score": 20.1
+  },
+  {
+    "ts": "2026-12-08T04:11:19+00:00",
+    "did": "did:plc:wslqcj666ry3djidqflltgic",
+    "handle": "jbiznews.bsky.social",
+    "followers_count": 38,
+    "bio_keyword_hits": 0,
+    "query_hits": 4,
+    "score": 20.0
+  },
+  {
+    "ts": "2026-12-08T04:11:19+00:00",
+    "did": "did:plc:kswch3o6tahdun3dqgbxho2f",
+    "handle": "mermerlkwd.bsky.social",
+    "followers_count": 6349,
+    "bio_keyword_hits": 1,
+    "query_hits": 1,
+    "score": 20.0
+  },
+  {
+    "ts": "2026-12-08T04:11:19+00:00",
+    "did": "did:plc:unxi6c6mqf6ojvpdivhazs5k",
+    "handle": "patinate.bsky.social",
+    "followers_count": 587,
+    "bio_keyword_hits": 1,
+    "query_hits": 1,
+    "score": 15.6
+  },
+  {
+    "ts": "2026-12-08T04:11:19+00:00",
+    "did": "did:plc:eqn37juwp3efjhg2goryurtc",
+    "handle": "saeersabil.bsky.social",
+    "followers_count": 212,
+    "bio_keyword_hits": 1,
+    "query_hits": 1,
+    "score": 15.2
+  },
+  {
+    "ts": "2026-12-08T04:11:19+00:00",
+    "did": "did:plc:vo2arbc5guqb6hzstpqnhys4",
+    "handle": "herasoover.bsky.social",
+    "followers_count": 60,
+    "bio_keyword_hits": 1,
+    "query_hits": 1,
+    "score": 15.1
   }
 ]
