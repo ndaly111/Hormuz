@@ -625,5 +625,16 @@
     "text": "We're tracking 1.7 commercial transits per day through Hormuz, down 98% from pre-war levels. The strait is effectively closed to normal traffic.",
     "image": true,
     "followers": 205
+  },
+  {
+    "ts": "2026-12-09T00:24:58+00:00",
+    "target_uri": "at://did:plc:u4o26nximjdtgooqshfz45zr/app.bsky.feed.post/3n45ujivyjd2c",
+    "target_url": "https://bsky.app/profile/shipwreck75.bsky.social/post/3n45ujivyjd2c",
+    "target_author": "shipwreck75.bsky.social",
+    "target_likes": 35,
+    "reply_uri": "at://did:plc:re5ruem7nstbawfze2d3oizy/app.bsky.feed.post/3n473z4pif22o",
+    "text": "We're at day 270 of effective closure with just 1.7 commercial transits daily, that's 2% of normal traffic. The LNG hit is dramatic, but the real story is what's not moving through at all.",
+    "image": true,
+    "followers": 207
   }
 ]
