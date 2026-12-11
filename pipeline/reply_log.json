@@ -636,5 +636,27 @@
     "text": "We're at day 270 of effective closure with just 1.7 commercial transits daily, that's 2% of normal traffic. The LNG hit is dramatic, but the real story is what's not moving through at all.",
     "image": true,
     "followers": 207
+  },
+  {
+    "ts": "2026-12-11T06:51:35+00:00",
+    "target_uri": "at://did:plc:amzpvaf7juduztuxue7tjxvh/app.bsky.feed.post/3n4czjaqoas2c",
+    "target_url": "https://bsky.app/profile/mercoglianos.bsky.social/post/3n4czjaqoas2c",
+    "target_author": "mercoglianos.bsky.social",
+    "target_likes": 34,
+    "reply_uri": "at://did:plc:re5ruem7nstbawfze2d3oizy/app.bsky.feed.post/3n4eskczduh2y",
+    "text": "Shipowners are reading the numbers: 2.7 transits daily vs. 90 pre-war. That's the risk premium no press release closes.",
+    "image": true,
+    "followers": 211
+  },
+  {
+    "ts": "2026-12-11T06:51:35+00:00",
+    "target_uri": "at://did:plc:fgzfg4udrqh65qrfuzpjccxn/app.bsky.feed.post/3n4dbcyu2bc2y",
+    "target_url": "https://bsky.app/profile/mrglobaltoo.bsky.social/post/3n4dbcyu2bc2y",
+    "target_author": "mrglobaltoo.bsky.social",
+    "target_likes": 31,
+    "reply_uri": "at://did:plc:re5ruem7nstbawfze2d3oizy/app.bsky.feed.post/3n4eskea54k2t",
+    "text": "That's a real squeeze on shipowners. We're tracking 2.7 commercial transits a day through Hormuz right now, down 97% from pre-war levels, most operators have already rerouted or parked their vessels.",
+    "image": true,
+    "followers": 211
   }
 ]
