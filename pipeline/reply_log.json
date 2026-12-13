@@ -658,5 +658,16 @@
     "text": "That's a real squeeze on shipowners. We're tracking 2.7 commercial transits a day through Hormuz right now, down 97% from pre-war levels, most operators have already rerouted or parked their vessels.",
     "image": true,
     "followers": 211
+  },
+  {
+    "ts": "2026-12-13T05:25:16+00:00",
+    "target_uri": "at://did:plc:lzcoujf7r7lgjvx2yrmpvxlc/app.bsky.feed.post/3n4ieujnxik2j",
+    "target_url": "https://bsky.app/profile/jessefelder.com/post/3n4ieujnxik2j",
+    "target_author": "jessefelder.com",
+    "target_likes": 119,
+    "reply_uri": "at://did:plc:re5ruem7nstbawfze2d3oizy/app.bsky.feed.post/3n4jonlqh452x",
+    "text": "We're seeing 2.7 transits a day on AIS right now, that's 3% of pre-war traffic. If attacks do widen, the real constraint isn't retaliation risk, it's whether tanker crews will show up at all.",
+    "image": true,
+    "followers": 213
   }
 ]
