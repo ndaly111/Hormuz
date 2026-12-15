@@ -669,5 +669,16 @@
     "text": "We're seeing 2.7 transits a day on AIS right now, that's 3% of pre-war traffic. If attacks do widen, the real constraint isn't retaliation risk, it's whether tanker crews will show up at all.",
     "image": true,
     "followers": 213
+  },
+  {
+    "ts": "2026-12-15T11:02:00+00:00",
+    "target_uri": "at://did:plc:svawqo4jxobyyuqmixplvcux/app.bsky.feed.post/3n4ofk72bns22",
+    "target_url": "https://bsky.app/profile/bgrueskin.bsky.social/post/3n4ofk72bns22",
+    "target_author": "bgrueskin.bsky.social",
+    "target_likes": 69,
+    "reply_uri": "at://did:plc:re5ruem7nstbawfze2d3oizy/app.bsky.feed.post/3n4pcfochgo2o",
+    "text": "We're at 2.7 commercial transits per day through Hormuz right now, down 97% from pre-war levels. The WSJ piece and today's incidents show why those numbers matter more than any official statement.",
+    "image": true,
+    "followers": 217
   }
 ]
