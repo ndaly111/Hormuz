@@ -1978,5 +1978,95 @@
     "bio_keyword_hits": 1,
     "query_hits": 1,
     "score": 15.1
+  },
+  {
+    "ts": "2026-12-15T11:56:40+00:00",
+    "did": "did:plc:ib7h75rajy7xqyfiwyph6des",
+    "handle": "bullhornwire.bsky.social",
+    "followers_count": 71,
+    "bio_keyword_hits": 1,
+    "query_hits": 3,
+    "score": 25.1
+  },
+  {
+    "ts": "2026-12-15T11:56:40+00:00",
+    "did": "did:plc:5zww7zorx2ajw7hqrhuix3ba",
+    "handle": "byteseu.bsky.social",
+    "followers_count": 2126,
+    "bio_keyword_hits": 0,
+    "query_hits": 4,
+    "score": 22.1
+  },
+  {
+    "ts": "2026-12-15T11:56:41+00:00",
+    "did": "did:plc:oqzqktvweibbxd7kewqqyvgx",
+    "handle": "hyperionintel.bsky.social",
+    "followers_count": 60,
+    "bio_keyword_hits": 1,
+    "query_hits": 2,
+    "score": 20.1
+  },
+  {
+    "ts": "2026-12-15T11:56:41+00:00",
+    "did": "did:plc:ezpali7ezilyld3isckshenq",
+    "handle": "factsforu.bsky.social",
+    "followers_count": 554,
+    "bio_keyword_hits": 0,
+    "query_hits": 3,
+    "score": 15.6
+  },
+  {
+    "ts": "2026-12-15T11:56:41+00:00",
+    "did": "did:plc:6z3quguxzoondmckkj3l2c5l",
+    "handle": "primereports.bsky.social",
+    "followers_count": 206,
+    "bio_keyword_hits": 1,
+    "query_hits": 1,
+    "score": 15.2
+  },
+  {
+    "ts": "2026-12-15T11:56:41+00:00",
+    "did": "did:plc:gikud6cztnjj2yra5zc46cjv",
+    "handle": "maritimecurrent.bsky.social",
+    "followers_count": 105,
+    "bio_keyword_hits": 1,
+    "query_hits": 1,
+    "score": 15.1
+  },
+  {
+    "ts": "2026-12-15T11:56:41+00:00",
+    "did": "did:plc:7ojweobfii3t3rx3nqhrhtyr",
+    "handle": "scottlucas.bsky.social",
+    "followers_count": 10124,
+    "bio_keyword_hits": 0,
+    "query_hits": 2,
+    "score": 15.0
+  },
+  {
+    "ts": "2026-12-15T11:56:41+00:00",
+    "did": "did:plc:7k4vfws3kkxokmrg5co7n2b6",
+    "handle": "greatmatrix.bsky.social",
+    "followers_count": 1003,
+    "bio_keyword_hits": 0,
+    "query_hits": 2,
+    "score": 11.0
+  },
+  {
+    "ts": "2026-12-15T11:56:41+00:00",
+    "did": "did:plc:js3rsez6n6jvfw3kqmfdjput",
+    "handle": "ysy1976.bsky.social",
+    "followers_count": 247,
+    "bio_keyword_hits": 0,
+    "query_hits": 2,
+    "score": 10.2
+  },
+  {
+    "ts": "2026-12-15T11:56:41+00:00",
+    "did": "did:plc:suvulhnae2uo34qwvcsamvit",
+    "handle": "dailyturkic.bsky.social",
+    "followers_count": 145,
+    "bio_keyword_hits": 0,
+    "query_hits": 2,
+    "score": 10.1
   }
 ]
