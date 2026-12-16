@@ -57,17 +57,41 @@ PRE_CLOSURE_START = "2025-02-28"
 PRE_CLOSURE_END = "2026-02-27"
 
 
-def download_csv() -> pd.DataFrame:
-    """Download the PortWatch CSV with retries.
+# Waits between download attempts. ArcGIS Hub's export 404s for long
+# stretches (Nov 4/5/6/10/24/30, Dec 16 2026) — a 90s retry window never
+# outlasted one, so spread attempts over ~18 minutes.
+RETRY_WAITS = (60, 120, 300, 600)
+
+# PortWatch publishes weekly, so a missed day loses nothing. Only fail the run
+# (and email) when the published JSON hasn't changed for longer than one
+# publishing cycle plus slack.
+STALE_AFTER_DAYS = 10
+
+
+def published_age_days() -> float | None:
+    """Days since site/data/transits.json last changed, or None if unknown."""
+    try:
+        updated = json.loads(OUTPUT_JSON.read_text(encoding="utf-8"))["updated"]
+        ts = datetime.fromisoformat(updated)
+    except (OSError, ValueError, KeyError, TypeError):
+        return None
+    if ts.tzinfo is None:
+        ts = ts.replace(tzinfo=timezone.utc)
+    return (datetime.now(timezone.utc) - ts).total_seconds() / 86400
+
+
+def download_csv() -> pd.DataFrame | None:
+    """Download the PortWatch CSV with retries; None if upstream stays down.
 
     ArcGIS Hub's /downloads/data endpoint is regularly flaky — the CSV is
-    generated on demand and 5xx errors are common during high-load windows.
-    Retry transient failures so a single blip doesn't fail the daily run.
+    generated on demand, and both 5xx errors and multi-hour 404 stretches
+    happen. Retry transient failures so a blip doesn't fail the daily run.
     """
     last_err: Exception | None = None
-    for attempt in range(1, 4):  # 3 attempts: t+0, t+30s, t+90s
+    attempts = len(RETRY_WAITS) + 1
+    for attempt in range(1, attempts + 1):
         try:
-            print(f"Downloading {PORTWATCH_CSV} (attempt {attempt}/3)")
+            print(f"Downloading {PORTWATCH_CSV} (attempt {attempt}/{attempts})")
             r = requests.get(PORTWATCH_CSV, timeout=180)
             # 5xx from ArcGIS Hub is almost always transient; retry.
             if 500 <= r.status_code < 600:
@@ -82,14 +106,13 @@ def download_csv() -> pd.DataFrame:
         except (requests.exceptions.RequestException, pd.errors.ParserError) as e:
             last_err = e
             print(f"  attempt {attempt} failed: {e}")
-            if attempt < 3:
-                wait = 30 * attempt  # 30s, then 60s
+            if attempt < attempts:
+                wait = RETRY_WAITS[attempt - 1]
                 print(f"  retrying in {wait}s")
                 time.sleep(wait)
-    raise SystemExit(
-        f"PortWatch upstream unavailable after 3 attempts ({last_err}). "
-        "Existing site/data/transits.json kept; no changes pushed."
-    )
+    print(f"PortWatch upstream unavailable after {attempts} attempts ({last_err}). "
+          "Existing site/data/transits.json kept; no changes pushed.")
+    return None
 
 
 def write_cache(df: pd.DataFrame) -> None:
@@ -265,6 +288,16 @@ def write_payload(payload: dict) -> bool:
 
 def main() -> int:
     df = download_csv()
+    if df is None:
+        age = published_age_days()
+        if age is not None and age <= STALE_AFTER_DAYS:
+            print(f"::warning::PortWatch download failed; published data is "
+                  f"{age:.1f} days old (limit {STALE_AFTER_DAYS}), so not failing the run.")
+            return 0
+        shown = "unknown" if age is None else f"{age:.1f} days"
+        print(f"::error::PortWatch download failed and published data is stale "
+              f"({shown}, limit {STALE_AFTER_DAYS} days).")
+        return 1
     h = hormuz_only(df)
     # Validate the Hormuz slice before replacing the cache or published JSON.
     write_cache(df)

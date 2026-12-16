@@ -173,6 +173,61 @@ def post(png_bytes: bytes, caption: str) -> str:
     return response.uri
 
 
+def _post_len(caption: str) -> int:
+    # len() counts code points, which is >= Bluesky's grapheme count
+    # (emoji with variation selectors count 2 here, 1 there), so it is safe.
+    return len(caption) + 2 + len(SITE_LABEL)
+
+
+def fit_caption(caption: str) -> str:
+    """Trim the caption until caption + "\\n\\n" + site label fits 300.
+
+    The lede is capped at 130 chars, but the rest of the caption varies with
+    the outlet list, so lede days overflowed (301 on 2026-12-09, 304 on
+    2026-11-12) and Bluesky rejected the whole post. Degrade in order:
+    trailing hashtags (keep the first), then the "Reported by" outlet list,
+    then that line entirely. The lede and stat line are never cut.
+    """
+    import re
+
+    lines = caption.split("\n")
+    tag_re = re.compile(r"\s+#\w+$")
+
+    def joined() -> str:
+        return "\n".join(lines)
+
+    # 1. Drop trailing hashtags from hashtag lines, keeping the first tag.
+    for i in range(len(lines) - 1, -1, -1):
+        if not lines[i].lstrip().startswith("#"):
+            continue
+        while _post_len(joined()) > POST_CHAR_LIMIT and tag_re.search(lines[i]):
+            lines[i] = tag_re.sub("", lines[i])
+
+    # 2. Shorten, then drop, the outlet attribution line.
+    for i, line in enumerate(lines):
+        m = re.match(r"^(\S*\s*Reported by )(.*)$", line)
+        if not m or _post_len(joined()) <= POST_CHAR_LIMIT:
+            continue
+        prefix, rest = m.groups()
+        names = [n for n in rest.split(", ") if not re.fullmatch(r"\+\d+ more", n)]
+        extra = sum(int(x) for x in re.findall(r"\+(\d+) more", rest))
+        total = len(names) + extra
+        while len(names) > 1 and _post_len(joined()) > POST_CHAR_LIMIT:
+            names.pop()
+            lines[i] = f"{prefix}{', '.join(names)}, +{total - len(names)} more"
+        if _post_len(joined()) > POST_CHAR_LIMIT:
+            lines[i] = ""
+
+    fitted = re.sub(r"\n{3,}", "\n\n", joined()).strip("\n")
+    if fitted != caption:
+        print(f"  caption trimmed to fit {POST_CHAR_LIMIT}: "
+              f"{_post_len(caption)} -> {_post_len(fitted)} chars")
+    if _post_len(fitted) > POST_CHAR_LIMIT:
+        raise SystemExit(f"Caption still {_post_len(fitted)} chars after trimming "
+                         f"(limit {POST_CHAR_LIMIT}): {fitted!r}")
+    return fitted
+
+
 def build_recap_caption() -> str:
     """Weekly recap caption computed straight from transits.json — no news
     pipeline. Posted Sundays with the d30 chart for visual contrast."""
@@ -401,6 +456,8 @@ def main() -> int:
         else:
             hook_key = None
             print("  no lede or hook; posting data-only caption")
+
+        caption = fit_caption(caption)
 
         # Never post text identical to a recent post. Happens on data-only
         # days when PortWatch hasn't advanced (Sept 16/17/20 2026 went out
