@@ -680,5 +680,27 @@
     "text": "We're at 2.7 commercial transits per day through Hormuz right now, down 97% from pre-war levels. The WSJ piece and today's incidents show why those numbers matter more than any official statement.",
     "image": true,
     "followers": 217
+  },
+  {
+    "ts": "2026-12-16T06:50:20+00:00",
+    "target_uri": "at://did:plc:u4o26nximjdtgooqshfz45zr/app.bsky.feed.post/3n4pjej5di22z",
+    "target_url": "https://bsky.app/profile/shipwreck75.bsky.social/post/3n4pjej5di22z",
+    "target_author": "shipwreck75.bsky.social",
+    "target_likes": 58,
+    "reply_uri": "at://did:plc:re5ruem7nstbawfze2d3oizy/app.bsky.feed.post/3n4resksmls2e",
+    "text": "We're at day 277 of the closure with just 2.7 commercial transits per day showing up on AIS, that's 3% of normal traffic. The Qatari LNG hit today is exactly why the numbers stay this low.",
+    "image": true,
+    "followers": 221
+  },
+  {
+    "ts": "2026-12-16T06:50:20+00:00",
+    "target_uri": "at://did:plc:767ycrlfjmddxgnxsylkfbrd/app.bsky.feed.post/3n4pljdfnqc26",
+    "target_url": "https://bsky.app/profile/roryjohnston.bsky.social/post/3n4pljdfnqc26",
+    "target_author": "roryjohnston.bsky.social",
+    "target_likes": 39,
+    "reply_uri": "at://did:plc:re5ruem7nstbawfze2d3oizy/app.bsky.feed.post/3n4resnagqf2n",
+    "text": "Four attacks in 24 hours and we're still at 2.7 transits per day, 3% of normal. The numbers show what shipping companies actually think about the risk.",
+    "image": true,
+    "followers": 221
   }
 ]
