@@ -5748,5 +5748,20 @@
       "quotes": 0
     },
     "kind": "weekly_recap"
+  },
+  {
+    "ts": "2026-12-17T17:59:51+00:00",
+    "post_uri": "at://did:plc:re5ruem7nstbawfze2d3oizy/app.bsky.feed.post/3n4v2oap3fc23",
+    "lede": "Iran hits four tankers as Hormuz traffic crawls at 4% of normal on day 285",
+    "had_news_cluster": true,
+    "story_headline": "Iran Claims Two Tankers Hit Mines as It Tightens Hormuz Controls",
+    "outlets": [
+      "Financial Times",
+      "Marine Link",
+      "Reuters",
+      "The Maritime Executive"
+    ],
+    "article_count": 65,
+    "engagement": null
   }
 ]
