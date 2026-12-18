@@ -5763,5 +5763,18 @@
     ],
     "article_count": 65,
     "engagement": null
+  },
+  {
+    "ts": "2026-12-18T20:54:30+00:00",
+    "post_uri": "at://did:plc:re5ruem7nstbawfze2d3oizy/app.bsky.feed.post/3n4xuvhzayu2n",
+    "lede": "Eight nations demand end to shipping attacks as Hormuz stays at 4% of normal on day 285",
+    "had_news_cluster": true,
+    "story_headline": "Eight Nations Discuss Shipping Security in Berlin",
+    "outlets": [
+      "Reuters",
+      "gCaptain"
+    ],
+    "article_count": 5,
+    "engagement": null
   }
 ]
