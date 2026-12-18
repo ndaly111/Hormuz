@@ -702,5 +702,27 @@
     "text": "Four attacks in 24 hours and we're still at 2.7 transits per day, 3% of normal. The numbers show what shipping companies actually think about the risk.",
     "image": true,
     "followers": 221
+  },
+  {
+    "ts": "2026-12-18T18:29:53+00:00",
+    "target_uri": "at://did:plc:756gaaeewovgn4axja34ajne/app.bsky.feed.post/3n4x4hifvws2p",
+    "target_url": "https://bsky.app/profile/nicholasgrossman.bsky.social/post/3n4x4hifvws2p",
+    "target_author": "nicholasgrossman.bsky.social",
+    "target_likes": 358,
+    "reply_uri": "at://did:plc:re5ruem7nstbawfze2d3oizy/app.bsky.feed.post/3n4xmtc5nkt2x",
+    "text": "We're at 3.7 transits a day through Hormuz now, 96% below normal. The attacks are spreading, but the real story is how much shipping has already abandoned the route.",
+    "image": true,
+    "followers": 224
+  },
+  {
+    "ts": "2026-12-18T18:29:53+00:00",
+    "target_uri": "at://did:plc:y5t3tgyytllqmju25v3s4ejs/app.bsky.feed.post/3n4xcrsx6nk2b",
+    "target_url": "https://bsky.app/profile/starsandstripes.bsky.social/post/3n4xcrsx6nk2b",
+    "target_author": "starsandstripes.bsky.social",
+    "target_likes": 101,
+    "reply_uri": "at://did:plc:re5ruem7nstbawfze2d3oizy/app.bsky.feed.post/3n4xmtdedtt2x",
+    "text": "We're tracking 3.7 commercial transits per day through Hormuz right now, that's 96% below normal. Even with attacks making headlines, the actual flow of ships is what matters for oil markets.",
+    "image": true,
+    "followers": 224
   }
 ]
