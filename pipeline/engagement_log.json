@@ -5762,7 +5762,13 @@
       "The Maritime Executive"
     ],
     "article_count": 65,
-    "engagement": null
+    "engagement": {
+      "fetched_at": "2026-12-19T16:29:40+00:00",
+      "likes": 4,
+      "reposts": 1,
+      "replies": 0,
+      "quotes": 0
+    }
   },
   {
     "ts": "2026-12-18T20:54:30+00:00",
