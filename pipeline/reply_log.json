@@ -724,5 +724,16 @@
     "text": "We're tracking 3.7 commercial transits per day through Hormuz right now, that's 96% below normal. Even with attacks making headlines, the actual flow of ships is what matters for oil markets.",
     "image": true,
     "followers": 224
+  },
+  {
+    "ts": "2026-12-21T21:53:23+00:00",
+    "target_uri": "at://did:plc:forft2qtzk4plnajazyctgrx/app.bsky.feed.post/3n55ekxqabk2r",
+    "target_url": "https://bsky.app/profile/azintel.bsky.social/post/3n55ekxqabk2r",
+    "target_author": "azintel.bsky.social",
+    "target_likes": 26,
+    "reply_uri": "at://did:plc:re5ruem7nstbawfze2d3oizy/app.bsky.feed.post/3n57jlwz2g52g",
+    "text": "Through 284 days of incidents, we're seeing 3.7 commercial transits daily, down 96% from normal traffic. The strait hasn't actually closed, but it's functionally a trickle.",
+    "image": true,
+    "followers": 225
   }
 ]
