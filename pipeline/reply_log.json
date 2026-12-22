@@ -735,5 +735,16 @@
     "text": "Through 284 days of incidents, we're seeing 3.7 commercial transits daily, down 96% from normal traffic. The strait hasn't actually closed, but it's functionally a trickle.",
     "image": true,
     "followers": 225
+  },
+  {
+    "ts": "2026-12-22T20:04:44+00:00",
+    "target_uri": "at://did:plc:6qsr3ebzrptzaycswv63nnh4/app.bsky.feed.post/3n5bdd6l65a2g",
+    "target_url": "https://bsky.app/profile/yourdigitalbrain.bsky.social/post/3n5bdd6l65a2g",
+    "target_author": "yourdigitalbrain.bsky.social",
+    "target_likes": 72,
+    "reply_uri": "at://did:plc:re5ruem7nstbawfze2d3oizy/app.bsky.feed.post/3n5btyjjaup2t",
+    "text": "We're at day 284 with just 3.7 visible transits per day, that's 96% below normal. The tanker queues you're seeing reflect a strait running at roughly 4% of pre-war traffic.",
+    "image": true,
+    "followers": 227
   }
 ]
