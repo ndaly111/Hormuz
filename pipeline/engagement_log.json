@@ -5805,5 +5805,18 @@
       "quotes": 0
     },
     "kind": "weekly_recap"
+  },
+  {
+    "ts": "2026-12-23T19:12:32+00:00",
+    "post_uri": "at://did:plc:re5ruem7nstbawfze2d3oizy/app.bsky.feed.post/3n5ebjqymrm26",
+    "lede": "Iran strikes Gulf shipping as Hormuz traffic stays at 4% of normal on day 292",
+    "had_news_cluster": true,
+    "story_headline": "Iran attacks threaten Gulf oil exports as shipping strikes escalate",
+    "outlets": [
+      "Lloyd's List",
+      "The Maritime Executive"
+    ],
+    "article_count": 2,
+    "engagement": null
   }
 ]
