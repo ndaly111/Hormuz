@@ -746,5 +746,27 @@
     "text": "We're at day 284 with just 3.7 visible transits per day, that's 96% below normal. The tanker queues you're seeing reflect a strait running at roughly 4% of pre-war traffic.",
     "image": true,
     "followers": 227
+  },
+  {
+    "ts": "2026-12-24T19:42:59+00:00",
+    "target_uri": "at://did:plc:u4o26nximjdtgooqshfz45zr/app.bsky.feed.post/3n5g7ukugzc2o",
+    "target_url": "https://bsky.app/profile/shipwreck75.bsky.social/post/3n5g7ukugzc2o",
+    "target_author": "shipwreck75.bsky.social",
+    "target_likes": 66,
+    "reply_uri": "at://did:plc:re5ruem7nstbawfze2d3oizy/app.bsky.feed.post/3n5gtpht4uw2c",
+    "text": "We're down to 3.7 visible transits a day through Hormuz now, that's 96% below what moved through before. Shipowners aren't just disputing charter terms, they're voting with their vessels.",
+    "image": true,
+    "followers": 229
+  },
+  {
+    "ts": "2026-12-24T19:42:59+00:00",
+    "target_uri": "at://did:plc:krddjq56g2tupaku6yp7jmec/app.bsky.feed.post/3n5eg2uvrgs2h",
+    "target_url": "https://bsky.app/profile/mickeykuhns.bsky.social/post/3n5eg2uvrgs2h",
+    "target_author": "mickeykuhns.bsky.social",
+    "target_likes": 28,
+    "reply_uri": "at://did:plc:re5ruem7nstbawfze2d3oizy/app.bsky.feed.post/3n5gtpiuroh2n",
+    "text": "We're at day 291 of the closure with just 3.7 visible transits per day, 96% below normal. The tanker attacks off Oman show the strait's paralysis is spreading beyond the chokepoint itself.",
+    "image": true,
+    "followers": 229
   }
 ]
