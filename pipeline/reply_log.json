@@ -768,5 +768,16 @@
     "text": "We're at day 291 of the closure with just 3.7 visible transits per day, 96% below normal. The tanker attacks off Oman show the strait's paralysis is spreading beyond the chokepoint itself.",
     "image": true,
     "followers": 229
+  },
+  {
+    "ts": "2026-12-28T23:34:18+00:00",
+    "target_uri": "at://did:plc:c7ocgtuam5t56eb72y7d4hnu/app.bsky.feed.post/3n5ovbwqtys24",
+    "target_url": "https://bsky.app/profile/pawbaby2.bsky.social/post/3n5ovbwqtys24",
+    "target_author": "pawbaby2.bsky.social",
+    "target_likes": 45,
+    "reply_uri": "at://did:plc:re5ruem7nstbawfze2d3oizy/app.bsky.feed.post/3n5rciube3k2k",
+    "text": "The strait sees 3.7 commercial transits daily on AIS, 96% below pre-war levels. Iran's leverage is real traffic, not rhetoric.",
+    "image": true,
+    "followers": 232
   }
 ]
