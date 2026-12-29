@@ -2158,5 +2158,95 @@
     "bio_keyword_hits": 0,
     "query_hits": 2,
     "score": 10.4
+  },
+  {
+    "ts": "2026-12-29T00:08:25+00:00",
+    "did": "did:plc:ewwwkdaurqzrask2yjpuu3kn",
+    "handle": "isaiahbishop.bsky.social",
+    "followers_count": 8173,
+    "bio_keyword_hits": 2,
+    "query_hits": 1,
+    "score": 30.0
+  },
+  {
+    "ts": "2026-12-29T00:08:26+00:00",
+    "did": "did:plc:gxjo6ney3ywknt7wlqr4ljju",
+    "handle": "grainydispatch.bsky.social",
+    "followers_count": 242,
+    "bio_keyword_hits": 0,
+    "query_hits": 4,
+    "score": 20.2
+  },
+  {
+    "ts": "2026-12-29T00:08:26+00:00",
+    "did": "did:plc:mydywtt6mrrpvr6hgpvsu6r7",
+    "handle": "whyisthat.bsky.social",
+    "followers_count": 30327,
+    "bio_keyword_hits": 0,
+    "query_hits": 3,
+    "score": 20.0
+  },
+  {
+    "ts": "2026-12-29T00:08:26+00:00",
+    "did": "did:plc:x4cfjzolz4xw6ybfw3hjob7q",
+    "handle": "b21raider.bsky.social",
+    "followers_count": 4569,
+    "bio_keyword_hits": 0,
+    "query_hits": 3,
+    "score": 19.6
+  },
+  {
+    "ts": "2026-12-29T00:08:26+00:00",
+    "did": "did:plc:rfh2f5pq3oxphxxoaatw664x",
+    "handle": "petervogel.bsky.social",
+    "followers_count": 2491,
+    "bio_keyword_hits": 1,
+    "query_hits": 1,
+    "score": 17.5
+  },
+  {
+    "ts": "2026-12-29T00:08:26+00:00",
+    "did": "did:plc:ngpctbzmm2uwvmb3th6alxj5",
+    "handle": "geeknik.bsky.social",
+    "followers_count": 433,
+    "bio_keyword_hits": 1,
+    "query_hits": 1,
+    "score": 15.4
+  },
+  {
+    "ts": "2026-12-29T00:08:26+00:00",
+    "did": "did:plc:zpwohi57btdzglpmukw7wqvm",
+    "handle": "fthrof4.bsky.social",
+    "followers_count": 204,
+    "bio_keyword_hits": 1,
+    "query_hits": 1,
+    "score": 15.2
+  },
+  {
+    "ts": "2026-12-29T00:08:26+00:00",
+    "did": "did:plc:wojhmyplemfruw6pxryxocmw",
+    "handle": "ukdefencejournal.org.uk.web.brid.gy",
+    "followers_count": 74,
+    "bio_keyword_hits": 1,
+    "query_hits": 1,
+    "score": 15.1
+  },
+  {
+    "ts": "2026-12-29T00:08:26+00:00",
+    "did": "did:plc:n2vb7dwdoezhtbso6qgkedf5",
+    "handle": "ajsignalnotnoise.bsky.social",
+    "followers_count": 42,
+    "bio_keyword_hits": 1,
+    "query_hits": 1,
+    "score": 15.0
+  },
+  {
+    "ts": "2026-12-29T00:08:26+00:00",
+    "did": "did:plc:2g4ozpjxrwesjdog6eys44si",
+    "handle": "thesteadystate.org",
+    "followers_count": 31465,
+    "bio_keyword_hits": 0,
+    "query_hits": 2,
+    "score": 15.0
   }
 ]
