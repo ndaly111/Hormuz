@@ -5855,5 +5855,18 @@
     ],
     "article_count": 22,
     "engagement": null
+  },
+  {
+    "ts": "2026-12-30T19:47:47+00:00",
+    "post_uri": "at://did:plc:re5ruem7nstbawfze2d3oizy/app.bsky.feed.post/3n5vwraes6u2t",
+    "lede": "Oil tankers reroute around Iran as Hormuz traffic collapses to 3% of normal on day 299",
+    "had_news_cluster": true,
+    "story_headline": "Vast Network of Gulf Oil Transfers Shifts to Evade Iran Attacks",
+    "outlets": [
+      "Bloomberg",
+      "gCaptain"
+    ],
+    "article_count": 3,
+    "engagement": null
   }
 ]
