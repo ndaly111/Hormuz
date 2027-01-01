@@ -5873,7 +5873,13 @@
       "gCaptain"
     ],
     "article_count": 3,
-    "engagement": null
+    "engagement": {
+      "fetched_at": "2027-01-01T19:25:47+00:00",
+      "likes": 1,
+      "reposts": 1,
+      "replies": 0,
+      "quotes": 0
+    }
   },
   {
     "ts": "2026-12-30T22:34:54+00:00",
@@ -5886,6 +5892,12 @@
       "The Maritime Executive"
     ],
     "article_count": 25,
-    "engagement": null
+    "engagement": {
+      "fetched_at": "2027-01-01T19:25:47+00:00",
+      "likes": 3,
+      "reposts": 0,
+      "replies": 0,
+      "quotes": 0
+    }
   }
 ]
