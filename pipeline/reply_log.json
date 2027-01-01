@@ -779,5 +779,16 @@
     "text": "The strait sees 3.7 commercial transits daily on AIS, 96% below pre-war levels. Iran's leverage is real traffic, not rhetoric.",
     "image": true,
     "followers": 232
+  },
+  {
+    "ts": "2027-01-01T21:03:57+00:00",
+    "target_uri": "at://did:plc:u4o26nximjdtgooqshfz45zr/app.bsky.feed.post/3n62c4wbm4c2o",
+    "target_url": "https://bsky.app/profile/shipwreck75.bsky.social/post/3n62c4wbm4c2o",
+    "target_author": "shipwreck75.bsky.social",
+    "target_likes": 69,
+    "reply_uri": "at://did:plc:re5ruem7nstbawfze2d3oizy/app.bsky.feed.post/3n633xpfbj42m",
+    "text": "Through all this, we're tracking 2.4 commercial transits per day through Hormuz, that's 3% of normal traffic. Seven tankers hitting mines today shows why even that skeleton flow is at serious risk.",
+    "image": true,
+    "followers": 236
   }
 ]
